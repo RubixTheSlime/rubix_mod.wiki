@@ -1,4 +1,3 @@
-# Trans Rights are Human Rights
 yep, this be Rubix' Mod alright. Some day there will be more documentation here. Anything not covered in here is probably covered in a video.
 
 It is highly recommended to use ModMenu as it makes all the configuration much easier. On a server, or a lack of ModMenu, the config file can be found in `[minecraft root]/config/rubix.json5`. This mod is a collection of whatever i end up making, and each part must be enabled in said config before use.
