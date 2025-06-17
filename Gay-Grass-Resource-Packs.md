@@ -1,3 +1,5 @@
+**Note: this page has not yet been updated to reflect 1.1.0, which added video & png support, and some new options**
+
 Using resource packs, almost every part of Gay Grass can be modified.
 
 ## Getting Started
